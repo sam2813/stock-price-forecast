@@ -1,0 +1,6 @@
+{
+  "db": "stock",
+  "host": "mongodb+srv://dsac-fa-mvp-storage.gnkg0.mongodb.net/?authSource=%24external&authMechanism=MONGODB-X509&retryWrites=true&w=majority",
+  "tls": true,
+  "tlsCertificateKeyFile": "../DSCA_mongodb.pem"
+}

@@ -1,0 +1,7 @@
+yfinance==0.2.11
+pandas
+requests
+streamlit==1.12.0
+pymongo
+mongoengine
+certifi
